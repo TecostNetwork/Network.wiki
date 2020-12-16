@@ -17,10 +17,11 @@
 *   Dans le board
     *   S'attribuer le développement
     *   Le déplacer dans la colonne "**En cours"**
-    *   Ajouter le no de dev au début du titre (ex DEV\_39328 Configuration des partenaires)
+    *   Ajouter le no de dev au début du titre (ex "DEV\_39328 Configuration des partenaires")
 *   Créer une branche
     *   Si le développement est taggé "DEV" et vaut plus de 1 story point
-    *   Ou si vous le jugez nécessaire
+    *   (ou si vous le jugez nécessaire)
+    *   Nommer la branche avec le projet, no de dev et description simple (ex "sipres\_DEV\_XXXXX\_config\_partners")
 
 ## Pendant un développement
 
@@ -40,8 +41,7 @@
 ## Une fois le développement terminé
 
 *   Le chef de projet
-    *   Valide le développement
-    *   Ferme le développement dans le board
+    *   Valide le développement et le ferme dans le board
 *   Le développeur
     *   Merge la branche vers le HEAD
     *   Change le statut du développement sur "Traité" dans l'ERP
