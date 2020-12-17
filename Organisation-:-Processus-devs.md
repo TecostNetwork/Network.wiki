@@ -2,13 +2,14 @@
 
 *   S'assurer qu'on a tout terminé (TODOs, traductions, documentation...)
 *   Voir s'il y a des reviews à faire
+*   Démarrer un développement
 
 ## Démarrer un développement
 
 *   Choisir un développement dans la colonne "**Backlog"** du board
 *   Prendre connaissance du contenu
     *   Bien lire la carte et le cahier des charges
-    *   Demander un briefing avec Alexandre
+    *   Faire un briefing avec Alexandre
 *   Créer un développement dans l'ERP
     *   Indiquer le projet "Network"
     *   Indiquer la fonctionnalité si connue
@@ -34,7 +35,7 @@
 
 *   S'assurer que la DOD est respectée
 *   S'assurer que les règles de qualité sont respectées
-*   S'assurer que les critères d'acceptation du développements sont respectés
+*   S'assurer que les indications du cahier des charges et de la carte sont respectées
 *   Déplacer le développement dans "**Review**"
 *   Demander à un collègue d'effectuer une review du code
     *   Le reviewer prend connaissance du développement (carte et cahier des charges rapidement)
@@ -49,4 +50,3 @@
 *   Le développeur
     *   Merge la branche vers le HEAD
     *   Change le statut du développement sur "Traité" dans l'ERP
-    *   Choisit un autre développement ou continue celui qu'il a commencé
