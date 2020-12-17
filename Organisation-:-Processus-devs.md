@@ -33,7 +33,7 @@
 
 ## Vers la fin du développement
 
-*   S'assurer que la DOD est respectée
+*   S'assurer que la DOD est respectée (hors documentation)
 *   S'assurer que les règles de qualité sont respectées
 *   S'assurer que les indications du cahier des charges et de la carte sont respectées
 *   Déplacer le développement dans "**Review**"
@@ -41,7 +41,7 @@
     *   Le reviewer prend connaissance du développement (carte et cahier des charges rapidement)
     *   Si la review est OK : déplacer dans "**Done**"
     *   Si la review n'est pas OK : déplacer dans "**En cours**", corriger puis refaire une review
-*   Pendant la review, on peut commencer un nouveau développement sur une autre branche
+*   Pendant la review, on peut commencer un nouveau développement sur une autre branche ou faire la doc
 
 ## Une fois le développement terminé
 
