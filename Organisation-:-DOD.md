@@ -13,5 +13,4 @@
 *   Qualité du travail OK
     *   L'aspect graphique est en ordre
     *   Pas de fautes d'orthographe
-*   Testé sur Firefox, Chrome, Edge
 *   Documentation utilisateur
