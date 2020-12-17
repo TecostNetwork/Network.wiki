@@ -6,6 +6,9 @@
 ## Démarrer un développement
 
 *   Choisir un développement dans la colonne "**Backlog"** du board
+*   Prendre connaissance du contenu
+    *   Bien lire la carte et le cahier des charges
+    *   Demander un briefing avec Alexandre
 *   Créer un développement dans l'ERP
     *   Indiquer le projet "Network"
     *   Indiquer la fonctionnalité si connue
@@ -34,6 +37,7 @@
 *   S'assurer que les critères d'acceptation du développements sont respectés
 *   Déplacer le développement dans "**Review**"
 *   Demander à un collègue d'effectuer une review du code
+    *   Le reviewer prend connaissance du développement (carte et cahier des charges rapidement)
     *   Si la review est OK : déplacer dans "**Done**"
     *   Si la review n'est pas OK : déplacer dans "**En cours**", corriger puis refaire une review
 *   Pendant la review, on peut commencer un nouveau développement sur une autre branche
