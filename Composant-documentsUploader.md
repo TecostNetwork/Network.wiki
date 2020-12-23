@@ -19,29 +19,29 @@ Dans le xhtml : 
 
 ```html
 <sipres:documentsUploader id="documents" documents="#{editTherapy.documentsDto}" 
-	definedDocumentType="CARE_DATA"
+    definedDocumentType="CARE_DATA"
  applicant="#{editTherapy.therapy.applicant}" />
 ```
 
 Dans le contrôleur .java : 
 
-```
+```java
 private List<GeneralDocumentDto> documentsDto = new ArrayList<>();
 
 public List<GeneralDocumentDto> getDocumentsDto() {
-	return documentsDto;
+    return documentsDto;
 }
 
 public void setDocumentsDto(List<GeneralDocumentDto> documentsDto) {
-	this.documentsDto = documentsDto;
+    this.documentsDto = documentsDto;
 }
 
 public void enter() {
-	documentsDto = GeneralDocumentDto.parseToDto(therapyVersion.getDocuments());
+    documentsDto = GeneralDocumentDto.parseToDto(therapyVersion.getDocuments());
 }
 
 public void save(ActionEvent e) {
-	therapyVersion.setDocuments(GeneralDocumentService.mergeDto(documentsDto));
-	TherapyService.merge(therapy, therapyVersion);
+    therapyVersion.setDocuments(GeneralDocumentService.mergeDto(documentsDto));
+    TherapyService.merge(therapy, therapyVersion);
 }
 ```
