@@ -21,7 +21,7 @@ Dans un code xhtml on peut utiliser : 
 
 Dans un test unitaire, il faut utiliser les valeurs traduites lorsqu'on veut faire des comparaisons ou assertions. Il ne faut JAMAIS comparer une valeur d'enum avec un texte fabriqué. La raison est simple : le texte produit sur la page html est la valeur traduite de l'enum, qu'elle ait été traduite ou non en anglais (langue des tests). Il est donc beaucoup plus sûr et moins casse-tête de comparer la valeur traduite de l'enum avec le texte produit à l'écran.
 
-```
+```java
 //Bons exemples
 Assert.assertEquals(Translator.$(myExpectedEnumValue), getText("id:to:enum:text"));
 Assert.assertEquals(myExpectedEnumValue.getTranslation(), getText("id:to:enum:text"));
@@ -30,5 +30,4 @@ Assert.assertEquals(myExpectedEnumValue.getTranslation(), getText("id:to:enum:te
 Assert.assertEquals("RequestStatusType.PENDING", getText("id:to:enum:text"));
 Assert.assertEquals("PENDING", getText("id:to:enum:text"));
 Assert.assertEquals("En traitement", getText("id:to:enum:text"));
-
 ```
