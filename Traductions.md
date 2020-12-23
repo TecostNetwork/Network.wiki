@@ -2,8 +2,8 @@
 
 Lorsqu'on définit une clé de traduction, il y a deux possibilités : 
 
-*   Soit on utilise le préfixe "/". Par exemple "/My text" génère une traduction "/My text"
-*   Soit on ne l'utilise pas. Par exemple "My text" génère une traduction selon la page affichée "/path/to/page/x/My text" ou "/path/to/page/y/My text"
+*   Soit on utilise le préfixe `"/"`. Par exemple `"/My text"` génère une traduction `"/My text"`
+*   Soit on ne l'utilise pas. Par exemple `"My text"` génère une traduction selon la page affichée `"/path/to/page/x/My text"` ou `"/path/to/page/y/My text"`
 
 L'inconvénient de la seconde méthode est qu'une même traduction n'est pas réutilisée, et demande du travail lors du développement car il faut traduire des clés existantes (en les faisant hériter). Elle est justifiée pour les éléments propres à un écran, mais pas pour les popups, composants ou fragments qui peuvent être inclus dans de nouvelles pages. Aussi, pour un mot couramment utilisé (chercher, éditer...) ou pour des mots récurrents dans certains thèmes et utilisés dans plusieurs pages et popups (unité de concentration, forme galénique) il est intéressant de les préfixer. 
 
