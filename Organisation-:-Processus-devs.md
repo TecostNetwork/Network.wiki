@@ -25,7 +25,7 @@
 *   Créer une branche
     *   Si le développement est taggé "DEV" et vaut plus de 1 story point
     *   (ou si vous le jugez nécessaire)
-    *   Nommer la branche avec le projet, no de dev et description simple (ex "sipres\_DEV\_XXXXX\_config\_partners")
+    *   Nommer la branche avec le projet, no de dev et description simple (ex "sipres/dev/DEV\_XXXXX\_config\_partners")
 
 ## Pendant un développement
 
