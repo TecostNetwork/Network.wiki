@@ -11,10 +11,10 @@ Ce n'est pas toujours facile de distinguer quand il faut ou non préfixer une cl
 
 | Cas | Exemple | Clé à utiliser |
 | --- | --- | --- |
-| Pour les mots génériques | "Save", "Edit", "Search"... | Utiliser "/Save" |
-| Pour les mots propres à une popup, composant ou fragment | "Create new applicant" | Utiliser "/MyPopupName/CreateNewApplicant" |
-| Pour les mots propres à un thème spécifique | "Concentration unit", "Galenic form"... | Utiliser "/Drugs/Concentration unit" |
-| Pour les mots propres à un écran | "List of all requests" | Utiliser "List of all requests" |
+| Pour les mots génériques | "Save", "Edit", "Search"... | "/Save" |
+| Pour les mots propres à une popup, composant ou fragment | "Create new applicant" | "/MyPopupName/CreateNewApplicant" |
+| Pour les mots propres à un thème spécifique | "Concentration unit", "Galenic form"... | "/Drugs/Concentration unit" |
+| Pour les mots propres à un écran | "List of all requests" | "List of all requests" |
 
 ## Pour les enums
 
