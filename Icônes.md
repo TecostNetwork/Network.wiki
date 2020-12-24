@@ -1,5 +1,10 @@
 Avant de commencer, il faut savoir que les icônes ont un sens et une forme. Lorsqu'on utilise une icône, il ne faut pas juste prendre celle qui a la bonne image, mais également le bon nom. Un logiciel évolue au fil du temps et nous devrons tôt ou tard changer les icônes. Il est donc important qu'elles soient nommées correctement. Si une image correspond à votre besoin mais que le nom n'a rien à voir, il est préférable de créer une nouvelle icône avec la même image par exemple (voir la section "Ajouter une icône" plus bas.
 
+Pour l'usage et la création d'icônes, on devrait toujours pouvoir : 
+
+*   Changer une image sans devoir renommer l'icône.
+*   Changer une image sans devoir vérifier partout où elle s'affiche si on veut bien ce changement.
+
 ## Liste des icônes disponibles
 
 La liste de toutes les icônes du système se trouve dans la fonctionnalité "**Liste des icônes**" (ViewAllIcons.xhtml) de la catégorie "Développeur".
@@ -95,10 +100,24 @@ Si plus tard on a besoin de changer les images de certaines icônes, on peut le 
 
 <table><tbody><tr><td>Icons.disabled</td><td>Utilisée pour signifier qu'un élément est inactif</td><td><figure class="image"><img src="https://user-images.githubusercontent.com/74962829/103096118-2edcca80-4603-11eb-9700-1853c62829bd.png"></figure></td></tr><tr><td>Icons.disable</td><td>Utilisée pour l'action de désactiver un élément</td><td><figure class="image"><img src="https://user-images.githubusercontent.com/74962829/103096122-31d7bb00-4603-11eb-9007-d8064c0ff0ed.png"></figure></td></tr><tr><td>Icons.dataInvalid</td><td>Utilisée pour indiquer qu'une donnée est incorrecte</td><td><figure class="image"><img src="https://user-images.githubusercontent.com/74962829/103096289-c17d6980-4603-11eb-88d0-332906c19da5.png"></figure></td></tr><tr><td>Icons.dataIncomplete</td><td>Utilisée pour indiquer qu'une donnée n'est pas complète</td><td><figure class="image"><img src="https://user-images.githubusercontent.com/74962829/103096315-e1149200-4603-11eb-9224-63886bb44e57.png"></figure></td></tr><tr><td>Icons.warning</td><td>Utilisée pour indiquer à l'utilisateur qu'il doit faire attention à quelque chose</td><td><figure class="image"><img src="https://user-images.githubusercontent.com/74962829/103096362-f689bc00-4603-11eb-8c37-39f435bfc3a7.png"></figure></td></tr></tbody></table>
 
-Mauvais exemples : :-1: 
+Mauvais exemples : :-1:
 
-<table><tbody><tr><td>Icons.warning</td><td>Utilisée pour indiquer qu'une donnée n'est pas complète. En effet warning est un terme trop générique, ce qui laisserait quelqu'un d'autre l'utiliser dans un autre contexte. Quand on voudra changer cette icône, on risque d'avoir des surprises.</td><td><figure class="image"><img src="https://user-images.githubusercontent.com/74962829/103096315-e1149200-4603-11eb-9224-63886bb44e57.png"></figure></td></tr><tr><td>Icons.crossCircle</td><td>Utilisée on ne sait pas trop pourquoi... ici l'icône ne donne aucune information sur son sens, mais uniquement sur sa forme. Dans le cas où il s'agit de dire qu'une donnée est invalide, il est préférable d'utiliser un nom tel que "dataInvalid".&nbsp;</td><td><figure class="image"><img src="https://user-images.githubusercontent.com/74962829/103096122-31d7bb00-4603-11eb-9007-d8064c0ff0ed.png"></figure></td></tr></tbody></table>
+<table><tbody><tr><td>Icons.warning</td><td>Utilisée pour indiquer qu'une donnée n'est pas complète. En effet warning est un terme trop générique, ce qui laisserait quelqu'un d'autre l'utiliser dans un autre contexte. Quand on voudra changer cette icône, on risque d'avoir des surprises.</td><td><figure class="image"><img src="https://user-images.githubusercontent.com/74962829/103096315-e1149200-4603-11eb-9224-63886bb44e57.png"></figure></td></tr><tr><td>Icons.crossCircle</td><td>Utilisée on ne sait pas trop pourquoi... ici l'icône ne donne aucune information sur son sens, mais uniquement sur sa forme. On devrait normalement pouvoir changer l'image sans changer le nom, ce qui n'est clairement pas le cas ici. Dans le cas où il s'agit de dire qu'une donnée est invalide, il est préférable d'utiliser un nom tel que "dataInvalid".&nbsp;</td><td><figure class="image"><img src="https://user-images.githubusercontent.com/74962829/103096122-31d7bb00-4603-11eb-9007-d8064c0ff0ed.png"></figure></td></tr></tbody></table>
 
 ## Ajouter une icône FontAwesome
 
-Les icônes proviennent en principe de FontAwesome. Pour ajouter une icône il suffit d'ajouter une nouvelle constante IconDeclaration dans Icons.java.
+Les icônes proviennent en principe de FontAwesome. 
+
+*   Chercher une image qui convient sur [https://fontawesome.com/icons?d=gallery](https://fontawesome.com/icons?d=gallery)
+*   Noter le nom, ex : "fa-pencil"
+*   Dans Icons.java, ajouter une nouvelle constante IconDeclaration avec le nom de l'icône.
+    *   on indique également le groupe auquel elle fait partie, ce qui permet de les grouper dans la liste des icônes.
+    *   on indique également le style (light, solid...) mais il convient d'utiliser toujours le même pour plus d'homogénéité. On peut varier le style si une icône représente par exemple un disque plein en solid et un cercle vide en light.
+    *   on peut indiquer une couleur, par contre il ne faut le faire "parce qu'on trouve plus joli", et il faut savoir que les icônes sont colorées automatiquement lorsqu'elles se trouvent dans un bouton. On peut colorer une icône si elle représente un statut et que la couleur apporte du sens (ex : rouge pour erreur, orange pour warning, rouge pour refusé, orange pour accepté...)
+
+```java
+public final static IconDeclaration edit = new IconDeclaration(GENERIC, FA_LIGHT, "fa-edit");
+public final static IconDeclaration enable = new IconDeclaration(GENERIC, FA_LIGHT, "fa-check-circle");
+```
+
+Ajouter une icône Non-FontAwesome
