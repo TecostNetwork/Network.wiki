@@ -120,4 +120,20 @@ public final static IconDeclaration edit = new IconDeclaration(GENERIC, FA_LIGHT
 public final static IconDeclaration enable = new IconDeclaration(GENERIC, FA_LIGHT, "fa-check-circle");
 ```
 
-Ajouter une icône Non-FontAwesome
+## Ajouter une icône Non-FontAwesome
+
+Lorsque aucune icône ne convient sur FontAwesome (mais vraiment vraiment), il est possible de builder un fichier de fonts similaire à ceux de FontAwesome à partir d'images SVG.
+
+*   Se rendre sur IcoMoon et se connecter avec le compte commun : [https://icomoon.io/app/](https://icomoon.io/app/)
+*   Importer des SVG dans l'un des Set.
+    *   Attention à ne pas supprimer ou désélectionner des icônes existantes !
+    *   Attention à ne pas changer les glyphes (codes) des icônes existantes !
+    *   Le SVG doit être en noir et blanc et ne comporter qu'un seul path. Il ne doit donc pas être trop sophistiqué, mais c'est ce qu'on veut pour une icône.
+    *   Il faut aussi respecter le style graphique de l'application.
+*   Générer le font, ce qui donnera un fichier ZIP.
+*   Depuis ce ZIP : 
+    *   Copier les fichiers fonts (icomoon.eot/ttf/woff/svg) dans `/ch.tecost.sipres.web/src/META-INF/resources/font`
+    *   Ouvrir le fichier style.css et récupérer toutes les lignes à partir de la première déclaration d'icône (première règle .fa-quelquechose)
+    *   Coller les lignes dans le fichier `/ch.tecost.sipres.web/WebContent/resources/sass/custom-theme/_fontawesome_custom_icons.scss` juste après la mention `//Add icon glyphs here`. Il est préférable d'écraser les icônes déjà déclarées car normalement elles sont présentes dans ce que vous allez coller.
+    *   Lancer la compilation SCSS.
+    *   Ajouter les déclarations dans Icons.java en utilisant le style `FA_CUSTOM` et en référençant les icônes par leur nom comme pour fontAwesome.
