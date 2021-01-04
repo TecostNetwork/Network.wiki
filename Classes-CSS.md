@@ -1,3 +1,23 @@
+## InputGroups
+
+La classe `ui-inputgroup` permet de grouper visuellement plusieurs composants, comme un select avec un bouton d'action. 
+
+Dans le cas où on a un `<h:panelGrid columns="2">`, il faut wrapper les composants qui vont ensemble avec un `<h:panelGroup styleClass="ui-inputgroup">`.
+
+![](https://user-images.githubusercontent.com/74962829/103523074-9bfe2480-4e7b-11eb-9ddb-cefe25a842b8.png)
+
+```html
+<h:panelGrid columns="2" styleClass="editor-grid">
+   <t:label for="mySelect" value="_[/Organization]" />
+   <h:panelGroup styleClass="ui-inputgroup">
+      <p:selectOneMenu id="mySelect" value="#{controller.value}">
+         <f:selectItems value="#{controller.availableValues}" />
+      </p:selectOneMenu>
+      <p:commandButton id="myButton" actionListener="#{controller.action}" />
+   </h:panelGroup>
+</h:panelGrid>
+```
+
 ## Taille des icônes
 
 `<t:icon icon="#{​​​icons.generic.edit}​​​​​​​​​​" styleClass="fa-10x"/>` fait une icône taille x10
