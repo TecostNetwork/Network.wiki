@@ -2,7 +2,7 @@
 
 La classe `ui-inputgroup` permet de grouper visuellement plusieurs composants, comme un select avec un bouton d'action. 
 
-Dans le cas où on a un `<h:panelGrid columns="2">`, il faut wrapper les composants qui vont ensemble avec un `<h:panelGroup styleClass="ui-inputgroup">`.
+Dans le cas où on a un `<h:panelGrid columns="2">`, il faut wrapper les composants qui vont ensemble avec un `<h:panelGroup styleClass="ui-inputgroup">`. Ainsi, on a une colonne pour le label, et une colonne de la grille pour les deux composants.
 
 ![](https://user-images.githubusercontent.com/74962829/103523074-9bfe2480-4e7b-11eb-9ddb-cefe25a842b8.png)
 
