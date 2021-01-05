@@ -1,11 +1,17 @@
 ## Créer une branche
 
 *   Ouvrir un workspace sur le HEAD
-*   S'assurer que le code est bien synchroniser et qu'il n'y a rien à commiter.
+*   S'assurer que le code est bien synchronisé et qu'il n'y a rien à commiter.
 *   Sélectionner tous les projets > click droit > Team > Branch.
 *   Nommer la branche comme tel : sipres/dev/DEV\_XXXXX\_config\_partners
 
 ## Merge branche -> HEAD
+
+Lorsqu'en fin de développement, on veut reporter le code d'une branche DEV vers le HEAD : 
+
+*   Ouvrir un workspace sur la branche de destination (le HEAD).
+*   S'assurer que le code est bien synchronisé et qu'il n'y a rien à commiter.
+*   Sélectionner tous les projets > click droit > Team > Merge.
 
 ## Merge HEAD -> branche
 
