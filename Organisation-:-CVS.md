@@ -1,6 +1,6 @@
 ## Créer une branche
 
-*   Ouvrir un workspace sur le HEAD
+*   Ouvrir un workspace sur le **HEAD**.
 *   S'assurer que le code est bien synchronisé et qu'il n'y a rien à commiter.
 *   Sélectionner tous les projets > click droit > Team > Branch.
 *   Nommer la branche comme tel : sipres/dev/DEV\_XXXXX\_config\_partners
@@ -9,16 +9,36 @@
 
 Lorsqu'en fin de développement, on veut reporter le code d'une branche DEV vers le HEAD : 
 
-*   Ouvrir un workspace sur la branche de destination (le HEAD).
+*   Ouvrir un workspace sur le **HEAD** (destination).
 *   S'assurer que le code est bien synchronisé et qu'il n'y a rien à commiter.
 *   Sélectionner tous les projets > click droit > Team > Merge.
 
+![](https://user-images.githubusercontent.com/74962829/103665414-ad2a5c80-4f73-11eb-9f50-1ec1cc5819e7.png)
+
+Dans la popup de merge : 
+
+*   Pour le "end tag", choisir la branche de DEV.
+*   Pour le "start tag", devrait être automatique et correspondre au tag au moment de la création de la branche. En principe c'est "Root\_nomDeLaBranche".
+*   S'assurer que le radio "Preview the merge in the sychronize view" est coché.
+*   Cliquer sur Finish.
+
+![](https://user-images.githubusercontent.com/74962829/103665680-fda1ba00-4f73-11eb-9598-2c5cf3ebab47.png)
+
+À partir de ce moment, la vue synchronize s'ouvre et il faut : 
+
+*   Merger les changements de la branche DEV vers le workspace local, via les opérations merge, overwrite, mark as merged...
+
+Une fois que le code est rapatrié sur le workspace et que les conflits ont été résolu : 
+
+*   Synchroniser le workspace avec le HEAD (voir image ci-dessous).
+*   Commiter vers le HEAD.
+
 ## Merge HEAD -> branche
 
-Sert à mettre à jour une branche de développement pour que le code soit à jour, avec les dernières fonctionnalités / corrections du HEAD.
+Lorsqu'en court de développement, on veut mettre à jour une branche DEV pour profiter de nouveautés ou corrections du HEAD.
 
-*   Ouvrir un workspace avec la branche de destination (branche de dev).
-*   Commiter les changements qui ne le sont pas encore. Si on ne le fait pas, ils ne seront pas écrasés, mais ils seront mélangés au code provenant du HEAD.
+*   Ouvrir un workspace sur la branche **DEV** (destination).
+*   S'assurer que le code est bien synchronisé et qu'il n'y a rien à commiter.
 *   Sélectionner tous les projets > click droit > Team > Merge.
 
 ![](https://user-images.githubusercontent.com/74962829/103629132-3c1d8180-4f40-11eb-8fd0-2bcebf091380.png)
