@@ -1,17 +1,3 @@
-## TLDR
-
-Lors d'un merge, il faut utiliser les opérations dans les cas suivants : 
-
-Lors d'un merge, il faut voir votre code local comme le code qui fera foi et sera envoyé sur la destination. 
-
-*   Fichier entrant (bleu) : merge
-*   Fichier en conflit (rouge) : l'ouvrir dans le comparateur
-    *   S'il n'y a que des bouts de code en gris (code plus récent que la branche) et des bouts de code en bleu (code entrant) : on peut faire merge
-    *   S'il y a des bouts de code en rouge (code conflictuel) il faut voir manuellement ce qu'il convient de récupérer
-        *   Si on doit récupérer des bouts de code à la main, une fois terminé : faire mark as merged (le fichier restera en l'état avec les changements faits à la main)
-        *   Si on est sûr que la version entrante doit remplacer l'intégralité de l'existant : on peut faire overwrite (faut vraiment être sûr)
-        *   Si on pense que la version entrante est complètement obsolète : on peut faire mark as merged (le fichier restera en l'état)
-
 ## Créer une branche
 
 *   Ouvrir un workspace sur le **HEAD**.
@@ -78,3 +64,15 @@ Une fois que le code est rapatrié sur le workspace et que les conflits ont ét�
 *   Commiter vers la branche.
 
 ![](https://user-images.githubusercontent.com/74962829/103630846-8ef83880-4f42-11eb-91b5-d4cc6530014d.png)
+
+## Comment merger ?
+
+Lors d'un merge, il faut voir votre code local comme le code qui fera foi et sera envoyé sur la destination. 
+
+*   Fichier entrant (bleu) : merge
+*   Fichier en conflit (rouge) : l'ouvrir dans le comparateur
+    *   S'il n'y a que des bouts de code en gris (code plus récent que la branche) et des bouts de code en bleu (code entrant) : on peut faire merge
+    *   S'il y a des bouts de code en rouge (code conflictuel) il faut voir manuellement ce qu'il convient de récupérer
+        *   Si on doit récupérer des bouts de code à la main, une fois terminé : faire mark as merged (le fichier restera en l'état avec les changements faits à la main)
+        *   Si on est sûr que la version entrante doit remplacer l'intégralité de l'existant : on peut faire overwrite (faut vraiment être sûr)
+        *   Si on pense que la version entrante est complètement obsolète : on peut faire mark as merged (le fichier restera en l'état)
