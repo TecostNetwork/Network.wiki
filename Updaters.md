@@ -28,6 +28,7 @@ Il faut continuer à le placer dans un package avec votre abréviation (mw\_b, m
 
 Incrémentez database.version mais pas >= 1.1.0 (sic) ou 3.1.0 (sipres) pour votre correctif.
 
-Sur bugfix : updater basé sur l'ancienne structure de Translation.java avec package "jb\_b"
+POUR LES TRADUCTIONS SEULEMENT : 
 
-Sur head : updater basé sur la nouvelle structure de Translation.java sur nouveau système
+*   Sur bugfix : updater basé sur l'ancienne structure de Translation.java avec package "jb\_b"
+*   Sur head : updater basé sur la nouvelle structure de Translation.java sur nouveau système d'updaters
