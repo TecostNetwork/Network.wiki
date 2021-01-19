@@ -41,3 +41,12 @@ Pour mettre des marges à un élément, on peut utiliser les classes : 
 *   `p-ml` (margin left)
 
 Cela met une marge de 1rem qui convient dans la plupart des cas. ça permet de remplacer les `style="margin-top: 20px"` et cie. Il est également possible de spécifier la taille de la marge via `p-mt-1` `p-mt-2`... mais il convient d'utiliser la version sans nombre par défaut afin d'avoir des marges similaires dans la plupart des cas.
+
+## Éléments cachés selon la taille du device
+
+Pour cacher des éléments lorsque l'écran est grand, moyen ou petit, on utilise les classes suivantes : 
+
+*   `p-sm-hide` (caché sur petit écran comme un mobile)
+*   `p-md-hide` (caché sur un écran moyen comme un iPad portrait)
+*   `p-lg-hide` (caché sur un écran large comme un iPad paysage ou un petit moniteur)
+*   Aucune classe pour cacher sur un écran large, car sinon, bin autant ne jamais l'afficher :-)
