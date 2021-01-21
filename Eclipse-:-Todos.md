@@ -18,6 +18,8 @@ Ici par exemple on tape juste "todo" puis CTRL+ESPACE et l'auto-complétion nous
 
 ![](https://user-images.githubusercontent.com/74962829/105339752-58c2e600-5bdd-11eb-9f1f-4d3174e19ea7.png)
 
+![](https://user-images.githubusercontent.com/74962829/105341439-637e7a80-5bdf-11eb-9afa-c7c2a454b65a.png)
+
 Pour ceci, allez dans Window > Preferences > Java > Editor > Templates.
 
 Puis ajoutez un nouveau template avec le contenu "//TODO \[ap\] " où ap est votre abréviation. 
