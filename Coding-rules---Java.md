@@ -1,3 +1,5 @@
+## Comparaison d'enums
+
 ## If-else et accolades
 
 De manière générale, on préfère avoir trop d'accolades que pas assez.
