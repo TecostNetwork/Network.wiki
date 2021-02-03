@@ -1,5 +1,7 @@
 ## Comparaison d'enums
 
+Les enums doivent être comparées via == et non via equals() car c'est type-safe, null-safe, en cas d'erreur c'est détecté à la compilation et c'est plus pratique à écrire et à lire.
+
 ## If-else et accolades
 
 De manière générale, on préfère avoir trop d'accolades que pas assez.
