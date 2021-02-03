@@ -2,6 +2,8 @@
 
 Les enums doivent être comparées via == et non via equals() car c'est type-safe, null-safe, en cas d'erreur c'est détecté à la compilation et c'est plus pratique à écrire et à lire.
 
+![](https://user-images.githubusercontent.com/74962829/106718060-ce2cae80-6600-11eb-861a-f2fa74e02649.png)
+
 ## If-else et accolades
 
 De manière générale, on préfère avoir trop d'accolades que pas assez.
