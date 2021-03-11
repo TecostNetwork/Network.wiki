@@ -55,7 +55,5 @@ Pour cacher des éléments lorsque l'écran est grand, moyen ou petit, on utilis
 
 Il est possible de synchroniser les largeurs de colonnes entre plusieurs tables : 
 
-*   En utilisant la classe sync-cols sur les tables concernées.
-*   En utilisant la classe innertable-container sur la colonne contenant une sous-table.
-
-Exemple sans la synchronisation :
+*   En utilisant la classe `sync-cols` sur les tables concernées.
+*   En utilisant la classe `innertable-container` une \<p:column> contenant une table imbriquée, afin de synchroniser les sous-tables.
