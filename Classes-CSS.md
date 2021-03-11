@@ -50,3 +50,12 @@ Pour cacher des éléments lorsque l'écran est grand, moyen ou petit, on utilis
 *   `p-md-hide` (caché sur un écran moyen comme un iPad portrait)
 *   `p-lg-hide` (caché sur un écran large comme un iPad paysage ou un petit moniteur)
 *   Aucune classe pour cacher sur un écran large, car sinon, bin autant ne jamais l'afficher :-)
+
+## Synchronisation des colonnes de tables
+
+Il est possible de synchroniser les largeurs de colonnes entre plusieurs tables : 
+
+*   En utilisant la classe sync-cols sur les tables concernées.
+*   En utilisant la classe innertable-container sur la colonne contenant une sous-table.
+
+Exemple sans la synchronisation :
