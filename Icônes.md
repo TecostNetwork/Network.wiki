@@ -104,7 +104,7 @@ Mauvais exemples : :-1:
 
 <table><tbody><tr><td>Icons.warning</td><td>Utilisée pour indiquer qu'une donnée n'est pas complète. En effet warning est un terme trop générique, ce qui laisserait quelqu'un d'autre l'utiliser dans un autre contexte. Quand on voudra changer cette icône, on risque d'avoir des surprises.</td><td><figure class="image"><img src="https://user-images.githubusercontent.com/74962829/103096315-e1149200-4603-11eb-9224-63886bb44e57.png"></figure></td></tr><tr><td>Icons.crossCircle</td><td>Utilisée on ne sait pas trop pourquoi... ici l'icône ne donne aucune information sur son sens, mais uniquement sur sa forme. On devrait normalement pouvoir changer l'image sans changer le nom, ce qui n'est clairement pas le cas ici. Dans le cas où il s'agit de dire qu'une donnée est invalide, il est préférable d'utiliser un nom tel que "dataInvalid".&nbsp;</td><td><figure class="image"><img src="https://user-images.githubusercontent.com/74962829/103096122-31d7bb00-4603-11eb-9007-d8064c0ff0ed.png"></figure></td></tr></tbody></table>
 
-## Ajouter une icône FontAwesome
+## Ajouter une icône disponible dans FontAwesome
 
 Les icônes proviennent en principe de FontAwesome. 
 
@@ -122,18 +122,21 @@ public final static IconDeclaration enable = new IconDeclaration(GENERIC, FA_LIG
 
 ## Ajouter une icône Non-FontAwesome
 
-Lorsque aucune icône ne convient sur FontAwesome (mais vraiment vraiment), il est possible de builder un fichier de fonts similaire à ceux de FontAwesome à partir d'images SVG.
+Lorsque aucune icône ne convient sur FontAwesome (mais vraiment vraiment), il est possible d'ajouter nos propres icônes à un Kit FontAwesome (attention il y a un kit par projet).
 
-*   Se rendre sur IcoMoon et se connecter avec le compte commun : [https://icomoon.io/app/](https://icomoon.io/app/)
-*   Importer des SVG dans l'un des Set.
-    *   Attention à ne pas supprimer ou désélectionner des icônes existantes !
-    *   Attention à ne pas changer les glyphes (codes) des icônes existantes !
-    *   Le SVG doit être en noir et blanc et ne comporter qu'un seul path. Il ne doit donc pas être trop sophistiqué, mais c'est ce qu'on veut pour une icône.
-    *   Il faut aussi respecter le style graphique de l'application.
-*   Générer le font, ce qui donnera un fichier ZIP.
-*   Depuis ce ZIP : 
-    *   Copier les fichiers fonts (icomoon.eot/ttf/woff/svg) dans `/ch.tecost.sipres.web/src/META-INF/resources/font`
-    *   Ouvrir le fichier style.css et récupérer toutes les lignes à partir de la première déclaration d'icône (première règle .fa-quelquechose)
-    *   Coller les lignes dans le fichier `/ch.tecost.sipres.web/WebContent/resources/sass/custom-theme/_fontawesome_custom_icons.scss` juste après la mention `//Add icon glyphs here`. Il est préférable d'écraser les icônes déjà déclarées car normalement elles sont présentes dans ce que vous allez coller.
-    *   Lancer la compilation SCSS.
-    *   Ajouter les déclarations dans Icons.java en utilisant le style `FA_CUSTOM` et en référençant les icônes par leur nom comme pour fontAwesome.
+*   Se rendre sur [https://fontawesome.com/kits](https://fontawesome.com/kits) en se connectant avec le compte commun.
+*   Aller dans le kit du projet.
+
+![](https://user-images.githubusercontent.com/74962829/117457517-93ad1780-af49-11eb-94aa-225f6f84733d.png)
+
+*   Ajouter les SVG des icônes que vous avez trouvées (attention, il faut respecter certaines normes, mais un message d'erreur vous dira si le fichier n'est pas compatible)
+
+![](https://user-images.githubusercontent.com/74962829/117457679-c0612f00-af49-11eb-8be0-8b0743ee1e8c.png)
+
+*   Lancer le DevTool `UpdateFontAwesomeIconsKit.java`. Celui-ci va télécharger les règles CSS pour les icônes et le fichier de font, et mettre à jour ceux du projet automatiquement.
+*   Faire un refresh du projet web.
+*   Ajouter votre icône dans Icons.java (avec le style `FA_CUSTOM`).
+
+```java
+public final static IconDeclaration edit = new IconDeclaration(GENERIC, FA_CUSTOM, "fa-process");
+```
