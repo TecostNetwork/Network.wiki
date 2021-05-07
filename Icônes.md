@@ -130,6 +130,7 @@ Lorsque aucune icône ne convient sur FontAwesome (mais vraiment vraiment), il e
 ![](https://user-images.githubusercontent.com/74962829/117457517-93ad1780-af49-11eb-94aa-225f6f84733d.png)
 
 *   Ajouter les SVG des icônes que vous avez trouvées (attention, il faut respecter certaines normes, mais un message d'erreur vous dira si le fichier n'est pas compatible)
+*   Attention aussi à bien nommer votre icône, car c'est ce nom qui sera ensuite utilisé pour la référencer via "fa-votreIconeAvecUnSuperNom".
 
 ![](https://user-images.githubusercontent.com/74962829/117457679-c0612f00-af49-11eb-8be0-8b0743ee1e8c.png)
 
