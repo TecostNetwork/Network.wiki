@@ -1,5 +1,7 @@
 DrawIO permet de créer des diagrammes et de les partager pour travailler ensemble dessus. Les diagrammes peuvent être stockés sur notre GitHub, moyennant quelques configurations.
 
+Note : les fichiers doivent être placés dans [Network](https://github.com/TecostNetwork/Network)/[Workspace](https://github.com/TecostNetwork/Network/tree/main/Workspace)/**SIOR**/
+
 Dans DrawIO : 
 
 *   Choisir de créer ou d'ouvrir un diagramme à partir de GitHub.
