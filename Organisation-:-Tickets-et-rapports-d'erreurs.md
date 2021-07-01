@@ -18,7 +18,13 @@ Si la "plainte" du client semble injustifiée : 
 
 Pour résoudre un ticket : 
 
+*   S'attribuer le ticket et le mettre au statut "En cours".
 *   Reproduire le bug chez soi (si nécessaire aller chercher un dump).
 *   Régler le problème.
 *   Faire un test anti-régressif si applicable (dans la plupart des cas).
+*   Commiter les corrections.
 *   Passer au statut "Terminé" en indiquant la prochaine version (la dernière).
+
+Dans tous les cas : 
+
+*   Notez le temps passé sur le ticket dans votre feuille horaire (en faisant référence au ticket).
