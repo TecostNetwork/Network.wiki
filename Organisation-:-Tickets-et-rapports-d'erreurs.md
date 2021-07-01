@@ -8,6 +8,21 @@ Si des tickets/rapports vous concernent :
 *   Corrigez les tickets/rapports les plus urgents en premier.
 *   Corrigez les tickets/rapports moins urgents pour qu'on ne les accumule pas non plus.
 
+Conseil : utilisez un workspace dédié pour les corrections (ou 2 si nécessaire) : 
+
+*   Vous pourrez restaurer un dump du client sans perdre votre base de dev.
+*   Vous pourrez commiter les corrections rapidement sans attendre sur votre dev.
+*   Vous n'aurez pas d'interférences entre les tests unitaires qui plantent à cause du dev ou de la correction.
+*   Votre commit sera plus petit et vous serez plus serein en le faisant.
+
+## Télécharger un Dump
+
+Pour reproduire un problème, il faut souvent reprendre la base de données du client.
+
+*   Allez dans le menu de debug, sous Dump base de données.
+*   Téléchargez le dump.
+*   Restaurez-le chez vous avec NukeRestoreAndUpdateAnonymizedDump.java
+
 ## Tickets
 
 Les tickets sont écrits par nos clients lorsqu'ils rencontrent des bugs de comportement ou d'affichage inadéquats. Ils se trouvent dans l'ERP sous **Produits > Gestion des tickets**.
@@ -56,3 +71,13 @@ Si le client invalide une correction (statut "Validation refusée") :
 Dans tous les cas : 
 
 *   Notez le temps passé sur le ticket dans votre feuille horaire (en faisant référence au ticket).
+
+## Rapports d'erreurs
+
+Les rapports d'erreurs sont à traiter directement sur l'instance de test.
+
+*   Attribuez-vous les rapports qui semblent vous concerner.
+*   Vous pouvez attribuer un rapport à quelqu'un d'autre, prévenez juste, c'est plus sympa.
+*   Une fois le rapport corrigé, marquez-le comme "Corrigé" et indiquez la prochaine version (elle est remplie automatiquement, mais n'est pas à jour juste après déploiement, il faut au moins que quelqu'un la mette une fois. Vérifiez toujours que le no de version indiqué est celui de l'instance + 1).
+*   Les rapports "Régression" indiquent que l'erreur s'est reproduite après correction. Soit l'erreur persiste, soit le no de version indiqué n'était pas bon.
+*   En principe on ne met jamais un ticket sur "Abandon", sauf confirmation de la part d'Alexandre.
