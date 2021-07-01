@@ -48,11 +48,10 @@ Quand le client répond à votre "En attente du client" : 
 
 Si le client invalide une correction (statut "Validation refusée") :
 
-*   Cliquez sur le bouton loupe "Validations" et regardez ses remarques, en principe il indiquera d'autres détails. 
-*   Si le problème est différent (ça arrive) marquez à nouveau le ticket comme "Terminé" puis indiquez qu'il faut créer un autre ticket.
-*   Si le problème est le même et persiste bien, remettez-le à "En cours" quand vous re-travaillez dessus.
+*   Cliquez sur le bouton loupe "Validations" et regardez ses remarques, en principe il indiquera d'autres détails.
+*   Si vous constatez que le problème persiste également, remettez-le à "En cours" quand vous re-travaillez dessus.
 *   Si le problème est bien résolu chez vous, vérifiez le no de version et indiquez en commentaire qu'il faut attendre le prochain déploiement.
-*   Si le problème est résolu chez nous et que pour une raison obscure il ne l'est pas en production alors que la correction est livrée, on en discute. 
+*   Après ça si le problème persiste chez le client mais pas chez nous, on en parle, là c'est bizarre.
 
 Dans tous les cas : 
 
