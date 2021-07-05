@@ -13,7 +13,7 @@ Lorsqu'il faut exporter des documents : 
 
 Pour formater des dates en Java, utiliser le `DateUtils.dateFormat().format(maDate)`.
 
-*   Il existe plusieurs méthodes du même genre pour le formatage : 
+*   Il existe plusieurs méthodes du même genre pour le formatage :
     *   `DateUtils.dateFormat().format(maDate);` Date seule sans les heures (le plus courant lorsqu'on a des dates et que les heures ne nous intéressent pas).
     *   `DateUtils.dateTimeFormat().format(maDate);` Date et heure avec les minutes et secondes (quasi jamais utilisé).
     *   `DateUtils.dateTimeMinFormat().format(maDate);` Date et heure avec les minutes (le plus courant si on a besoin des heures).
@@ -22,3 +22,18 @@ Pour formater des dates en Java, utiliser le `DateUtils.dateFormat().format(maDa
 Ci-dessous : à gauche c'est bon, à droite c'est pas bon : 
 
 ![](https://user-images.githubusercontent.com/74962829/124467721-84efaf00-dd98-11eb-803f-df29325a9ebc.jpeg)
+
+## Traductions
+
+*   Utiliser de préférence des traductions absolues (commencent par "`/maCléDeTraduction`") qui évitent d'avoir à refaire les traductions pour chaque page.
+*   Pour les enums IRootTranslationOnly, utiliser `#{myEntity.myEnumStatus.translation}`. Ne pas essayer de construire la clé de traduction `#{_[/MyEnumStatus]}` ou d'autres dérivés.
+
+### ThreeStates
+
+Pour les ThreeStates dans les pages XHTML, il y a maintenant la possibilité de récupérer les valeurs traduites génériques, ce qui évite de retraduire pour chaque page. Aussi, l'ancienne méthode posait problème lorsqu'elle était utilisée dans une popup qui s'affiche sur plusieurs pages car la traduction doit être faite pour chaque page, et peut varier d'une page à l'autre pour notre popup ce qui n'est pas très cohérent.
+
+*   threeState.values (comme avant, il faut faire la traduction propre à la page, à n'utiliser que s'il vous faut des valeurs autres que oui/non).
+*   threeState.valuesYesNo (oui, non et vide pour les utilisations dans les éditeurs).
+*   threeState.valuesYesNoStar (oui, non et \* pour les utilisations dans les filtres).
+
+![](https://user-images.githubusercontent.com/74962829/124468942-06940c80-dd9a-11eb-8e87-8d8a84ee9afe.jpeg)
