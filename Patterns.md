@@ -1,3 +1,11 @@
+## Annotations security
+
+*   Sur un `Controller` qui nécessite d'être loggué : `@Security(roles = RoleType.XXX)`
+*   Sur un `ModalController` qui nécessite d'être loggué : `@StandardUserPage`
+*   Sur un `Controller` ou `ModalController` qui doit être accessible sans être loggué : `@SkipSecurity`
+*   Sur un `FragmentController` : aucune annotation
+*   Sur un `ComponentController` : aucune annotation
+
 ## Export de documents
 
 Lorsqu'il faut exporter des documents : 
