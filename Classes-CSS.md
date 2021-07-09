@@ -1,3 +1,36 @@
+## Tables label-value
+
+Pour obtenir des tables de données read-only avec les valeurs soulignées, on utilise les classes suivantes sur les `<table>` ou `<h:panelGrid>` : 
+
+*   `table-label-value` : table avec label et valeur soulignée.
+*   `table-label-value-2` : table avec label et valeur soulignée + label et valeur soulignée + ...
+*   `table-label-value-info` : table avec label, valeur soulignée et icône avec tooltip.
+
+Exemples : 
+
+`.table-label-value` affiche une table avec : 
+
+*   **label + valeur**
+*   **label + valeur + valeur**
+*   on peut avoir une colonne label et autant de colonnes valeurs que souhaitées.
+
+![](https://user-images.githubusercontent.com/74962829/125107765-7af3e600-e0e1-11eb-8d3e-c1aa8b2a135f.png)
+
+`.table-label-value-info` affiche une table avec : 
+
+*   **label + valeur + info**
+*   **label + valeur + valeur + info**
+*   on peut avoir une colonne label, autant de colonnes valeurs que souhaitées, et une colonne info
+
+![](https://user-images.githubusercontent.com/74962829/125107984-b42c5600-e0e1-11eb-81cf-a5e396d42ae7.png)
+
+`.table-label-value-2` affiche une table avec : 
+
+*   **label + valeur + label + valeur**
+*   on peut avoir autant de "duos" que souhaités, mais avec une seule colonne label et une seule colonne valeur chacun.
+
+![](https://user-images.githubusercontent.com/74962829/125108222-0ff6df00-e0e2-11eb-8a96-c8c470719d49.png)
+
 ## InputGroups
 
 La classe `ui-inputgroup` permet de grouper visuellement plusieurs composants, comme un select avec un bouton d'action. 
