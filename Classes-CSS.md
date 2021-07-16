@@ -86,7 +86,15 @@ Pour cacher des éléments lorsque l'écran est grand, moyen ou petit, on utilis
 
 ## Synchronisation des colonnes de tables
 
-Il est possible de synchroniser les largeurs de colonnes entre plusieurs tables : 
+Il est possible de synchroniser les largeurs de colonnes entre plusieurs tables. Attention ça ne synchronise que les tables d'une même itération : 
 
 *   En utilisant la classe `sync-cols` sur les tables concernées.
 *   En utilisant la classe `innertable-container` une \<p:column> contenant une table imbriquée, afin de synchroniser les sous-tables.
+
+Il est possible de synchroniser des tables ou \<h:panelGrid> ne faisant pas partie de la même itération, simplement situées à la suite les unes des autres : 
+
+*   En utilisant une classe `sync-cols-xyz` où xyz correspond à un identifiant commun aux tables à synchroniser. Si on souhaite synchroniser deux groupes de tables différents, on utilisera des xyz différents. Attention à mettre un identifiant "assez unique" pour que ça n'entre pas en conflit avec d'autres tables ailleurs sur la page, même si c'est peu probable. 
+
+Exemple ci-dessous avec deux panelGrids frères avec l'identifiant "appointment" : 
+
+![](https://user-images.githubusercontent.com/74962829/125978559-1f634090-31ab-4b02-8b22-aaf215acbcd5.png)
