@@ -1,3 +1,20 @@
+## Updaters selon la base de données
+
+! IMPORTANT !  
+ 
+
+On ne doit pas insérer de données dans les bases log et archive, et en principe on va éviter d'insérer des données dans les bases test.
+
+*   Pour qu'un updater ne se lance que sur main : on utilise le suffixe "\_main" sur le fichier
+*   Pour qu'un updater ne se lance pas sur les bases test : on utilise le suffixe "\_dev" sur le fichier
+
+Donc en gros :
+
+*   Ne jamais faire un updater qui touche la structure et insère des données en même temps.
+*   Pour un updater de la structure db : n'utiliser aucun suffixe
+*   Pour un updater contenant des données : utiliser la combinaison de suffixes "\_dev\_main"
+*   Si on tient quand même à insérer des données sur la base de test, on peut utiliser "\_main" tout seul
+
 ## Updaters sur branches HEAD ou DEV
 
 Les updaters sont organisés par packages ayant des noms de développements, tickets ou autre.
