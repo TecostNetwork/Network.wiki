@@ -21,7 +21,7 @@ SortKey NOT NULL et UNIQUE par parent :
 @Table(uniqueConstraints = { 
     @UniqueConstraint(name = "sort_key_parent_fk_ux", columnNames = { "sort_key", "parent_fk" }) //Unique par parent
 })
-public class MyEntity extends EntityBase<MyEntity> {
+public class MyEntity extends EntityBase<MyEntity> implements ISortKeyEntity<MyEntity> {
 
     @Column(nullable = false) //Toujours non-null
     getSortKey(){...}
