@@ -1,3 +1,45 @@
+## SortKeys
+
+Les entités ayant besoin d'un tri doivent implémenter `ISortKeyEntity`.
+
+Il faut également ajouter des contraintes en DB pour garantir l'intégrité. Il y a deux facteurs à prendre en compte :
+
+*   La sortKey est-elle nullable ? Parfois une sortKey est nulle sous certaines condition, par exemple si un élément est désactivé. Il faut utiliser une contrainte conditionnelle.
+*   La sortKey est-elle unique ? Parfois les entités d'une même table peuvent avoir la même sortKey car elles sont organisées hiérarchiquement. Par contre, les entités d'un même parent on en principe une sortKey unique, donc il faut utiliser une contrainte d'unicité multi-colonnes.
+
+SortKey NOT NULL et UNIQUE :
+
+```java
+@Column(nullable = false, unique = true) //Toujours non-null et unique
+getMyProperty(){...}
+```
+
+SortKey NOT NULL et UNIQUE par parent :
+
+```java
+@Entity
+@Table(uniqueConstraints = { @UniqueConstraint(name = "sort_key_parent_fk_ux", columnNames = { "sort_key", "parent_fk" }) }) //Unique par parent
+public class MyEntity extends EntityBase<MyEntity> {
+
+	@Column(nullable = false) //Toujours non-null
+	getSortKey(){...}
+
+}
+```
+
+SortKey nullable et UNIQUE :
+
+```java
+@ExprIndex(name = "unique_sort_key", unique = true, where = "sort_key IS NOT NULL") //Unique si non-null
+@Check(constraints = "(active = sort_key IS NOT NULL)") //Non-null si active
+getSortKey(){...}
+```
+
+*   Si on permet sortkey NULL, il faut :  
+    \`\`\`  
+      
+    \`\`\`
+
 ## Annotations security
 
 *   Sur un `Controller` qui nécessite d'être loggué : `@Security(roles = RoleType.XXX)`
