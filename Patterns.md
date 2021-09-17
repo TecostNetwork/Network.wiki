@@ -11,7 +11,7 @@ SortKey NOT NULL et UNIQUE :
 
 ```java
 @Column(nullable = false, unique = true) //Toujours non-null et unique
-getMyProperty(){...}
+getSortKey(){...}
 ```
 
 SortKey NOT NULL et UNIQUE par parent :
@@ -19,7 +19,7 @@ SortKey NOT NULL et UNIQUE par parent :
 ```java
 @Entity
 @Table(uniqueConstraints = { 
-	@UniqueConstraint(name = "sort_key_parent_fk_ux", columnNames = { "sort_key", "parent_fk" }) //Unique par parent
+    @UniqueConstraint(name = "sort_key_parent_fk_ux", columnNames = { "sort_key", "parent_fk" }) //Unique par parent
 })
 public class MyEntity extends EntityBase<MyEntity> {
 
