@@ -1,20 +1,19 @@
 ## SortKeys
 
-Les entités ayant besoin d'un tri doivent implémenter `ISortKeyEntity`.
+Les entités ayant besoin d'un tri doivent implémenter `ISortKeyEntity`. 
 
-Il faut également ajouter des contraintes en DB pour garantir l'intégrité. Il y a deux facteurs à prendre en compte :
+Le getter `getSortKey()` doit être non-nullable.
 
-*   La sortKey est-elle nullable ? Parfois une sortKey est nulle sous certaines condition, par exemple si un élément est désactivé. Il faut utiliser une contrainte conditionnelle.
-*   La sortKey est-elle unique ? Parfois les entités d'une même table peuvent avoir la même sortKey car elles sont organisées hiérarchiquement. Par contre, les entités d'un même parent on en principe une sortKey unique, donc il faut utiliser une contrainte d'unicité multi-colonnes.
+L'unicité de la sortKey doit être garantie. Certaines entités sont organisées hiérarchiquement et ont un parent (qui peut être une fk vers cette même entité ou vers une autre entité). La contrainte d'unicité ici doit tenir compte du parent car on ne veut pas deux mêmes sortKeys pour un même parent, par contre on autorise deux mêmes sortKeys sur deux parents différents.
 
-SortKey NOT NULL et UNIQUE :
+Cas non hiérarchique : NOT-NULL et UNIQUE
 
 ```java
 @Column(nullable = false, unique = true) //Toujours non-null et unique
 getSortKey(){...}
 ```
 
-SortKey NOT NULL et UNIQUE par parent :
+Cas hiérarchique : NOT-NULL et UNIQUE par parent
 
 ```java
 @Entity
@@ -29,15 +28,13 @@ public class MyEntity extends EntityBase<MyEntity> implements ISortKeyEntity<MyE
 }
 ```
 
-SortKey nullable et UNIQUE :
+Comme dit ci-dessus, la sortKey est en principe NON NULL. Toutefois, dans le cas exceptionnel où il faut permettre qu'elle soit nulle, on doit vérifier deux choses : si elle est unique si non nulle, et si elle est non nulle en fonction d'une règle. L'exemple ci-dessous peut servir pour ce genre de cas, mais il faut absolument les éviter.
 
 ```java
 @ExprIndex(name = "unique_sort_key", unique = true, where = "sort_key IS NOT NULL") //Unique si non-null
 @Check(constraints = "(active = sort_key IS NOT NULL)") //Non-null si active
 getSortKey(){...}
 ```
-
-SortKey nullable et UNIQUE par parent :
 
 ## Annotations security
 
