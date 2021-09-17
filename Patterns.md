@@ -35,10 +35,6 @@ SortKey nullable et UNIQUE :
 getSortKey(){...}
 ```
 
-*   Si on permet sortkey NULL, il faut :  
-    \`\`\`  
-      
-    \`\`\`
 
 ## Annotations security
 
