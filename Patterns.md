@@ -18,11 +18,13 @@ SortKey NOT NULL et UNIQUE par parent :
 
 ```java
 @Entity
-@Table(uniqueConstraints = { @UniqueConstraint(name = "sort_key_parent_fk_ux", columnNames = { "sort_key", "parent_fk" }) }) //Unique par parent
+@Table(uniqueConstraints = { 
+	@UniqueConstraint(name = "sort_key_parent_fk_ux", columnNames = { "sort_key", "parent_fk" }) //Unique par parent
+})
 public class MyEntity extends EntityBase<MyEntity> {
 
-	@Column(nullable = false) //Toujours non-null
-	getSortKey(){...}
+    @Column(nullable = false) //Toujours non-null
+    getSortKey(){...}
 
 }
 ```
@@ -35,6 +37,7 @@ SortKey nullable et UNIQUE :
 getSortKey(){...}
 ```
 
+SortKey nullable et UNIQUE par parent :
 
 ## Annotations security
 
