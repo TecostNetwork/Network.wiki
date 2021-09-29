@@ -49,3 +49,9 @@ Assert.assertEquals("RequestStatusType.PENDING", getText("id:to:enum:text"));
 Assert.assertEquals("PENDING", getText("id:to:enum:text"));
 Assert.assertEquals("En traitement", getText("id:to:enum:text"));
 ```
+
+## Transférer les traductions d'un projet à l'autre
+
+Lorsqu'on veut récupérer des traductions pour les mettre dans un autre projet (après avoir frameworkisé une fonctionnalité par ex.), il faut passer par la fonctionnalité des traductions et ne pas essayer de copier les traductions depuis les fichiers XML directement (au cas où la structure a changé depuis la création de la traduction).
+
+![](https://user-images.githubusercontent.com/74962829/135241163-1767cd5f-46e0-4ffc-b01a-10b666932831.png)
