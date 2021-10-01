@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [**Git en bref**](#git-en-bref)
+  - [**Git vs CVS**](#git-vs-cvs)
+  - [**Commit et branches**](#commit-et-branches)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # **Git en bref** 
 
 ## **Git vs CVS** 
