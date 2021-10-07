@@ -1,7 +1,5 @@
 Welcome to the Network wiki!
 
-## Table des matières 
-
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
