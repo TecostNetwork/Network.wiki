@@ -7,8 +7,6 @@
 
 Welcome to the Network wiki!
 
-# test
-
 ## Liens utiles
 
 PrimeFaces showcase : [https://www.primefaces.org/showcase/](https://www.primefaces.org/showcase/)
