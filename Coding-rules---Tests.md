@@ -17,7 +17,7 @@ Mails il faut faire : 
 
 ```
 public final static String BTN_EDIT = "myForm:myIteration:$:btnEdit";
-click("BTN_EDIT", 3);
+click(BTN_EDIT, 3);
 ```
 
 ## AssertEquals
