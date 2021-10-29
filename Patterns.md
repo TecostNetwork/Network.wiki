@@ -36,6 +36,12 @@ Comme dit ci-dessus, la sortKey est en principe NON NULL. Toutefois, dans le cas
 getSortKey(){...}
 ```
 
+Valable aussi ? TODO à voir avec MW ou NJ - est-ce que ça permet d'avoir plusieurs nulls ? Il semblerait que oui
+
+```
+ @Column(nullable = true, unique = true)
+```
+
 ## Annotations security
 
 *   Sur un `Controller` qui nécessite d'être loggué : `@Security(roles = RoleType.XXX)`
